@@ -205,7 +205,10 @@ The final result is sorted by revenue from highest to lowest. If two events have
 
 **Assignment:** B8A3 — EventHive Database Design & SQL Queries
 
-**Video Link:** [PASTE_YOUR_VIVA_VIDEO_LINK_HERE]
+**Video Link:** https://drive.google.com/file/d/1YiX-LaPi5a1ey7MXpu2vPMHFSit2OI0b/view or 
+ https://drive.google.com/file/d/1b1w64zBZIqnr21xaWYWPEaaz6-HYqMVR/view  or 
+ https://drive.google.com/file/d/1PbgCZkvAGrZMWnF5GAl7caizNACrsX3E/view or 
+ https://drive.google.com/file/d/1x3L8NgZjpriLWnI-SAGc7nAUgzzu30Fx/view?usp=sharing 
 
 The viva video covers all four required topics:
 
@@ -225,11 +228,3 @@ The project uses three connected tables to manage users, events and bookings whi
 The four SQL reports demonstrate how relational queries can retrieve booking history, identify events without booking history, filter available tech events and calculate ticket sales and revenue.
 
 This project provides practical experience in PostgreSQL database design, relational modelling and SQL reporting.
-
----
-
-**Batch:** 8
-
-**Assignment:** B8A3 — Assignment 3
-
-**Database:** PostgreSQL
