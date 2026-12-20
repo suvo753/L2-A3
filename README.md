@@ -98,7 +98,7 @@ Stores every ticket booking and cancellation history. It connects users with eve
 
 **EventHive Entity Relationship Diagram**
 
-[View EventHive ERD](PASTE_YOUR_ERD_PUBLIC_LINK_HERE)
+[View EventHive ERD] https://drawsql.app/teams/md-suvo/diagrams/3
 
 The ERD contains three tables: `users`, `events` and `bookings`. It shows their fields, primary keys, foreign keys, data types and relationships.
 
